@@ -1,0 +1,2 @@
+[console_scripts]
+cf = console_finder.cli:app
